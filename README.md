@@ -254,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3643-flip-square-submatrix-vertically](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/3643-flip-square-submatrix-vertically) |
+| [3844-longest-almost-palindromic-substring](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/3844-longest-almost-palindromic-substring) |
 ## String
 |  |
 | ------- |
@@ -298,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3713-longest-balanced-substring-i](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/3713-longest-balanced-substring-i) |
 | [3714-longest-balanced-substring-ii](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/3714-longest-balanced-substring-ii) |
 | [3838-weighted-word-mapping](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/3838-weighted-word-mapping) |
+| [3844-longest-almost-palindromic-substring](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/3844-longest-almost-palindromic-substring) |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
 ## Dynamic Programming
 |  |
@@ -334,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3640-trionic-array-ii](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/3640-trionic-array-ii) |
 | [3651-minimum-cost-path-with-teleportations](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/3651-minimum-cost-path-with-teleportations) |
 | [3660-jump-game-ix](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/3660-jump-game-ix) |
+| [3844-longest-almost-palindromic-substring](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/3844-longest-almost-palindromic-substring) |
 ## Math
 |  |
 | ------- |
