@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3838-weighted-word-mapping](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/3838-weighted-word-mapping) |
+| [3843-first-element-with-unique-frequency](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/3843-first-element-with-unique-frequency) |
 | [3875-construct-uniform-parity-array-i](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/3875-construct-uniform-parity-array-i) |
 | [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/3969-valid-subarrays-with-matching-sum-digits-i) |
 ## Binary Search
@@ -223,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3714-longest-balanced-substring-ii](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/3714-longest-balanced-substring-ii) |
 | [3721-longest-balanced-subarray-ii](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/3721-longest-balanced-subarray-ii) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
+| [3843-first-element-with-unique-frequency](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/3843-first-element-with-unique-frequency) |
 | [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/3969-valid-subarrays-with-matching-sum-digits-i) |
 ## Linked List
 |  |
@@ -567,6 +569,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [3039-apply-operations-to-make-string-empty](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/3039-apply-operations-to-make-string-empty) |
 | [3713-longest-balanced-substring-i](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/3713-longest-balanced-substring-i) |
+| [3843-first-element-with-unique-frequency](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/3843-first-element-with-unique-frequency) |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
 ## Stack
 |  |
