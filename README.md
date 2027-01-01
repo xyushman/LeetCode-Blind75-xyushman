@@ -141,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/0300-longest-increasing-subsequence) |
 | [0540-single-element-in-a-sorted-array](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/0704-binary-search) |
@@ -832,4 +833,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2568-minimum-impossible-or](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/2568-minimum-impossible-or) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/xyushman/LeetCode-Blind75-Parth/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
